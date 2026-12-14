@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f5e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.instagram {
+    width: 350px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.instagram h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+.instagram img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.instagram p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+#one {
+    color: #e91e63;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.instagram button {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.instagram button:hover {
+    background-color: #c2185b;
+    transform: scale(1.05);
+}
